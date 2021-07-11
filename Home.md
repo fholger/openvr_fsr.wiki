@@ -4,7 +4,7 @@
 
 Game|Engine|dll location|Works?|Images to compare|Extra Notes
 ---|---|---|---|---|---
-# Skyrim VR|Creation Engine|`steamapps/common`/ %TODO% |Yes|https://imgsli.com/NjAxNTM/0/1|
+Skyrim VR|Creation Engine|`steamapps/common`/ %TODO% |Yes|https://imgsli.com/NjAxNTM/0/1|
 Fallout 4 VR|Creation Engine|`steamapps/common`/ %TODO% |Yes|https://imgsli.com/NjAxNTE/0/1|
 Project Wingman|Unreal 4|`steamapps/common`/Project Wingman/Engine/Binaries/ThirdParty/OpenVR/OpenVRv1_5_17/Win64/ |Yes|%TODO%|
 DCS World|Custom?|`steamapps/common`/DCSWorld/bin/ |Yes|%TODO%|
