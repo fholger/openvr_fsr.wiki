@@ -4,6 +4,7 @@
 
 Game|Engine|dll location|Works?|Images to compare §|Extra Notes
 ---|---|---|---|---|---
+Elite Dangerous: Odyssey|TBD|`steamapps\common`\\Elite Dangerous\\Products\\elite-dangerous-odyssey-64\\Openvr\\win64|Yes||
 Skyrim VR|Creation Engine|%TODO% |Yes|https://imgsli.com/NjAxNTM/0/1|
 Fallout 4 VR|Creation Engine|%TODO% |Yes|https://imgsli.com/NjAxNTE/0/1|
 Project Wingman|Unreal 4|`steamapps/common`/Project Wingman/Engine/Binaries/ThirdParty/OpenVR/OpenVRv1_5_17/Win64/ |Yes|%TODO%|
