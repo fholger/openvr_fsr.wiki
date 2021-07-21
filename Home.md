@@ -13,7 +13,7 @@ Project Wingman|Unreal 4|`steamapps/common`/Project Wingman/Engine/Binaries/Thir
 Skyrim VR|Creation Engine|%TODO% |Yes|https://imgsli.com/NjAxNTM/0/1|
 Subnautica|Unity|(gamedir)\Subnautica_Data\Plugins|Yes||
 X-plane 11|Custom, OpenCl & Vulkan|`steamapps/common`/X-Plane 11/Resources/dlls/64 |No|https://imgsli.com/NjA3MjE/0/3|XP11 Vulkan+VR is unstable so no results; Vulkan is not supported by the mod, so all it does is downscale the render resolution without the actual FSR upscale||
-IL-2 Sturmovik: Battle for Stalingrad|Custom|steamapps\common\IL-2 Sturmovik Battle of Stalingrad\bin\game|Partial| |Eye convergence appears to be broken, while image quality is fine. User will see "double" with a slight offset when in use. Renders the game unplayable.||
+IL-2 Sturmovik: Battle for Stalingrad|Digital Warfare|steamapps\common\IL-2 Sturmovik Battle of Stalingrad\bin\game|Partial| |Eye convergence appears to be broken, while image quality is fine. User will see "double" with a slight offset when in use. Renders the game unplayable.||
 Vox Machinae|Unity|steamapps\common\Vox Machinae\vm_Data\Plugins\x86_64|Partial| |Eye convergence appears to be broken, while image quality is fine. User will see "double" with a slight offset when in use. Renders the game unplayable.||
 
 
