@@ -8,7 +8,7 @@ DCS World|Custom?|`steamapps/common`/DCSWorld/bin/ |Yes|%TODO%|[issue 14](https:
 Dirt 2|%TODO%|%TODO%|Yes*|%TODO%| very dark [issue #10](https://github.com/fholger/openvr_fsr/issues/10)
 Elite Dangerous: Odyssey|Cobra|`steamapps\common`\\Elite Dangerous\\Products\\elite-dangerous-odyssey-64\\Openvr\\win64|Yes||
 Fallout 4 VR|Creation Engine|%TODO% |Yes|https://imgsli.com/NjAxNTE/0/1|
-Medal of Honor Above and Beyond|Unreal|(gamedir)\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64|No||gets to downscale the image, no more [issue 32](https://github.com/fholger/openvr_fsr/issues/32)
+Medal of Honor Above and Beyond|Unreal|(gamedir)\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64|Yes*||UI elements are affected [issue 32](https://github.com/fholger/openvr_fsr/issues/32)
 Project Wingman|Unreal 4|`steamapps/common`/Project Wingman/Engine/Binaries/ThirdParty/OpenVR/OpenVRv1_5_17/Win64/ |Yes|%TODO%|
 Skyrim VR|Creation Engine|%TODO% |Yes|https://imgsli.com/NjAxNTM/0/1|
 Subnautica|Unity|(gamedir)\Subnautica_Data\Plugins|Yes||
