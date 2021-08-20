@@ -21,3 +21,8 @@ The Room VR|---|---|Yes|---|
 Swordsman VR|---|ViveApps\0b1cf65b-8d1d-4d4e-be9d-9f4b74050d1b\1626724819\WindowsNoEditor\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64|Yes|---|game location is for viveport.
 
 [§] (**TLDR: Please do not judge the quality of FSR solely by this mod :)** ) Important Disclaimer: This is a best-community-effort experiment and hack to bring this upscaling technique to VR games that do not support it natively. Please understand that the approach taken here cannot guarantee the optimal quality that FSR might, in theory, be capable of. AMD has specific recommendations on where and how FSR should be placed in the render pipeline. Due to the nature of this generic hack, I (the mod creator) cannot guarantee nor control that all of these recommendations are actually met for any particular game. Please do not judge the quality of FSR solely by this mod :)
+
+Tip for **DCS World** :
+There is a small caveat when using this driver/mod, in that it is only used by the game when started in SteamVR.
+Users of Oculus headsets will not see any enhancement because the driver/mod is simply not used.
+The solution is to start the game with the `--force_steam_VR` option.
