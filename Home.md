@@ -12,6 +12,7 @@ House of the Dying Sun|Unknown|steamapps\common\DyingSun\dyingsun_Data\Plugins|P
 IL-2 Sturmovik: Battle of Stalingrad|Digital Warfare|steamapps\common\IL-2 Sturmovik Battle of Stalingrad\bin\game|Yes| |If you experience double-vision when using, add the line `"radius": 2` to openvr_mod.cfg within the FSR settings.||
 Kayak VR|Unreal|(gamedir)\Engine\Binaries\ThirdParty\OpenVR|Yes||
 Medal of Honor Above and Beyond|Unreal|(gamedir)\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64|Yes*||UI elements are affected [issue 32](https://github.com/fholger/openvr_fsr/issues/32)
+Myst 2021|Unreal Engine 4|(gamedir)\Engine\Binaries\ThirdParty\OpenVR|Yes||
 Project Wingman|Unreal 4|`steamapps/common`/Project Wingman/Engine/Binaries/ThirdParty/OpenVR/OpenVRv1_5_17/Win64/ |Yes|%TODO%|
 Skyrim VR|Creation Engine|%TODO% |Yes|https://imgsli.com/NjAxNTM/0/1|
 Subnautica|Unity|(gamedir)\Subnautica_Data\Plugins|Yes||
