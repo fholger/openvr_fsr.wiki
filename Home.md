@@ -20,6 +20,7 @@ X-plane 11|Custom, OpenCl & Vulkan|`steamapps/common`/X-Plane 11/Resources/dlls/
 Vox Machinae|Unity|steamapps\common\Vox Machinae\vm_Data\Plugins\x86_64|Yes| |If you experience double-vision when using, add the line `"radius": 2` to openvr_mod.cfg within the FSR settings..||
 The Room VR|---|---|Yes|---|
 Swordsman VR|---|ViveApps\0b1cf65b-8d1d-4d4e-be9d-9f4b74050d1b\1626724819\WindowsNoEditor\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64|Yes|---|game location is for viveport.
+The Lab|Unity|steamapps\common\The Lab (3 different folders for the different games, choose which one you want to use it with)|Yes|I have a 1650 super and I used Balanced setting. Without FSR: https://i.imgur.com/Rt21AJt.png With FSR: https://i.imgur.com/41JiwyT.png|Seems to work fully but sometimes performance results can be different if you launch the game multiple times
 
 [§] (**TLDR: Please do not judge the quality of FSR solely by this mod :)** ) Important Disclaimer: This is a best-community-effort experiment and hack to bring this upscaling technique to VR games that do not support it natively. Please understand that the approach taken here cannot guarantee the optimal quality that FSR might, in theory, be capable of. AMD has specific recommendations on where and how FSR should be placed in the render pipeline. Due to the nature of this generic hack, I (the mod creator) cannot guarantee nor control that all of these recommendations are actually met for any particular game. Please do not judge the quality of FSR solely by this mod :)
 
