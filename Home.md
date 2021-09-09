@@ -15,6 +15,7 @@ Medal of Honor Above and Beyond|Unreal|(gamedir)\Engine\Binaries\ThirdParty\Open
 Myst 2021|Unreal Engine 4|(gamedir)\Engine\Binaries\ThirdParty\OpenVR|Yes||
 Project Wingman|Unreal 4|`steamapps/common`/Project Wingman/Engine/Binaries/ThirdParty/OpenVR/OpenVRv1_5_17/Win64/ |Yes|%TODO%|
 Skyrim VR|Creation Engine|%TODO% |Yes|https://imgsli.com/NjAxNTM/0/1|
+Star Wars: Squadrons|Frostbite 3|steamapps\common\STAR WARS Squadrons|Yes|---|In order to work, Easy Anti Cheat must be disabled with a simple renaming, as is described here: https://www.pcgamingwiki.com/wiki/Star_Wars:_Squadrons - Caveat: Disabling Anti Cheat may cause issues for online multiplayer use.|
 Subnautica|Unity|(gamedir)\\Subnautica_Data\\Plugins|Yes||
 Swordsman VR|---|ViveApps\\0b1cf65b-8d1d-4d4e-be9d-9f4b74050d1b\\1626724819\\WindowsNoEditor\\Engine\\Binaries\\ThirdParty\\OpenVR\\OpenVRv1_5_17\\Win64|Yes|---|game location is for viveport.
 The Lab|Unity|steamapps\\common\\The Lab (3 different folders for the different games, choose which one you want to use it with)|Yes|Without FSR: https://i.imgur.com/Rt21AJt.png With FSR: https://i.imgur.com/41JiwyT.png|Seems to work fully but sometimes performance results can be different if you launch the game multiple times
