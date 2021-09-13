@@ -22,6 +22,7 @@ The Lab|Unity|steamapps\\common\\The Lab (3 different folders for the different 
 The Room VR|---|---|Yes|---|
 Vox Machinae|Unity|steamapps\\common\\Vox Machinae\\vm_Data\\Plugins\\x86_64|Yes| |If you experience double-vision when using, add the line `"radius": 2` to openvr_mod.cfg within the FSR settings.
 X-plane 11|Custom, OpenCl & Vulkan|`steamapps/common`/X-Plane 11/Resources/dlls/64 |No|https://imgsli.com/NjA3MjE/0/3|XP11 Vulkan+VR is unstable so no results; Vulkan is not supported by the mod, so all it does is downscale the render resolution without the actual FSR upscale
+Risk of Rain 2 (with VR Mod)|Unity|(gamedir)\\Risk of Rain 2_Data\\Plugins|Yes||The openvr_api.dll won't be in the folder if the game has not been launched in VR at least once. The mod won't work if the Oculus Mode setting is enabled so make sure to use SteamVR.
 
 
 
