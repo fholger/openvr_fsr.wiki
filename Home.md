@@ -13,6 +13,7 @@ IL-2 Sturmovik: Battle of Stalingrad|Digital Warfare|steamapps\common\IL-2 Sturm
 Kayak VR|Unreal|(gamedir)\Engine\Binaries\ThirdParty\OpenVR|Yes||
 Medal of Honor Above and Beyond|Unreal|(gamedir)\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64|Yes*||UI elements are affected [issue 32](https://github.com/fholger/openvr_fsr/issues/32)
 Myst 2021|Unreal Engine 4|(gamedir)\Engine\Binaries\ThirdParty\OpenVR|Yes||
+No Man's Sky|Custom|%TODO%|Yes||
 Project Wingman|Unreal 4|`steamapps/common`/Project Wingman/Engine/Binaries/ThirdParty/OpenVR/OpenVRv1_5_17/Win64/ |Yes|%TODO%|
 Skyrim VR|Creation Engine|%TODO% |Yes|https://imgsli.com/NjAxNTM/0/1|
 Star Wars: Squadrons|Frostbite 3|steamapps\common\STAR WARS Squadrons|Yes|---|In order to work, Easy Anti Cheat must be disabled with a simple renaming, as is described here: https://www.pcgamingwiki.com/wiki/Star_Wars:_Squadrons - Caveat: Disabling Anti Cheat may cause issues for online multiplayer use.|
