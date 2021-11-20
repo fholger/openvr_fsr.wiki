@@ -13,7 +13,7 @@ IL-2 Sturmovik: Battle of Stalingrad|Digital Warfare|steamapps\common\IL-2 Sturm
 Kayak VR|Unreal|(gamedir)\Engine\Binaries\ThirdParty\OpenVR|Yes||
 Medal of Honor Above and Beyond|Unreal|(gamedir)\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64|Yes*||UI elements are affected [issue 32](https://github.com/fholger/openvr_fsr/issues/32)
 Myst 2021|Unreal Engine 4|(gamedir)\Engine\Binaries\ThirdParty\OpenVR|Yes||
-No Man's Sky|Custom|%TODO%|Yes||
+No Man's Sky|Custom|steamapps\common\No Man's Sky\Binaries|Yes||
 Project Wingman|Unreal 4|`steamapps/common`/Project Wingman/Engine/Binaries/ThirdParty/OpenVR/OpenVRv1_5_17/Win64/ |Yes|%TODO%|
 Risk of Rain 2 (with VR Mod)|Unity|(gamedir)\\Risk of Rain 2_Data\\Plugins|Yes||The openvr_api.dll won't be in the folder if the game has not been launched in VR at least once. The mod won't work if the Oculus Mode setting is enabled so make sure to use SteamVR.
 Skyrim VR|Creation Engine|%TODO% |Yes|https://imgsli.com/NjAxNTM/0/1|
