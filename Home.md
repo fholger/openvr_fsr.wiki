@@ -4,6 +4,7 @@
 
 Game|Engine|dll location|Works?|Images to compare §|Extra Notes
 ---|---|---|---|---|---
+Blade Runner 9732|Unity|(gamedir)\BR9732_Data\Plugins|Yes|https://imgsli.com/ODU0MTQ|
 DCS World|Custom?|`steamapps/common`/DCSWorld/bin/ |Yes|%TODO%|[issue 14](https://github.com/fholger/openvr_fsr/issues/14)
 Dirt 2|%TODO%|%TODO%|Yes*|%TODO%| very dark [issue #10](https://github.com/fholger/openvr_fsr/issues/10)
 Elite Dangerous: Odyssey|Cobra|`steamapps\common`\\Elite Dangerous\\Products\\elite-dangerous-odyssey-64\\Openvr\\win64|Yes||
