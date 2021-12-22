@@ -58,6 +58,14 @@
   * **§ Comparison:**  
   * **Notes:** Visuals and function are flawless but stick input appears to stop working when used. Unable to resolve via current troubleshooting.
 </details>
+<details><summary>❌ iRacing</summary>
+  
+  * **Engine:** Unknown
+  * **DLL path:** \programfiles(x86)\iracing\
+  * **Works?:**  No
+  * **§ Comparison:** 
+  * **Notes:** Easy Anti-cheat does not allow the alteration of the dll
+</details>
 <details><summary>✔️ IL-2 Sturmovik: Battle of Stalingrad</summary>
 
   * **Engine:** Digital Warfare
