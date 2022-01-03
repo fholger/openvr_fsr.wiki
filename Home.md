@@ -42,11 +42,11 @@
   * **§ Comparison:** https://imgsli.com/NjAxNTE/0/1
   * **Notes:** 
 </details>
-<details><summary>❌ Half-Life: Alyx</summary>
+<details><summary>✔️ Half-Life: Alyx</summary>
 
   * **Engine:** Source 2
   * **DLL path:** \steam\steamapps\common\Half-Life Alyx\game\bin\win64
-  * **Works?:**  No
+  * **Works?:**  Yes, since openvr_fsr v2.1. You might need to [disable dynamic resolution](https://github.com/fholger/openvr_fsr/issues/55#issuecomment-999588028).
   * **§ Comparison:** 
   * **Notes:** see [issue 55](https://github.com/fholger/openvr_fsr/issues/55)
 </details>
